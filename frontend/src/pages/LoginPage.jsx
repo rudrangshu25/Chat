@@ -39,9 +39,9 @@ const LoginPage = () => {
               <div className="size-10 rounded-xl bg-primary/10 flex justify-center items-center group-hover:bg-primary/20 transition-colors">
                 <MessageSquare className="size-6 text-primary" />
               </div>
-              <h1 className="text-2xl font-bold mt-2">Create Account</h1>
+              <h1 className="text-2xl font-bold mt-2">Login to your Account</h1>
               <p className="text-base-content/60">
-                Get started with your free account
+              Login to your account to start exploring.
               </p>
             </div>
           </div>
@@ -114,9 +114,9 @@ const LoginPage = () => {
           </form>
           <div className="text-center">
             <p className="text-base-content/60">
-              Already have an account?{" "}
-              <Link to={"/login"} className=" link link-primary font-bold">
-                Sign in
+              Don't have an account?{" "}
+              <Link to={"/signup"} className=" link link-primary font-bold">
+                Sign up
               </Link>
             </p>
           </div>
